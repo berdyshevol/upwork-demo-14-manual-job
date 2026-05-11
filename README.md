@@ -2,7 +2,7 @@
 
 ## Live demo
 
-https://upwork-demo-14-manual-fpnpsxo76-berdyshevols-projects.vercel.app
+https://upwork-demo-14-manual-job.vercel.app
 
 
 A deployable Next.js slice of MyGradHub showing the core MVP loop: browse graduation vendors, view a profile, and "book" via a mock Stripe Checkout flow with a card payment.
